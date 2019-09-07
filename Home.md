@@ -1,1 +1,1 @@
-Welcome to the Libexec.AspnetCore.EnvironmentHeaders wiki!
+Welcome to the Libexec.AspnetCore.EnvironmentHeaders wiki! [Learn how to use the library.](https://github.com/rnelson/Libexec.AspnetCore.EnvironmentHeaders/wiki/Usage)
